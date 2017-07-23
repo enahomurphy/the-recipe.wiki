@@ -1,4 +1,4 @@
-Criteria needed fo raising a PR
+Criteria needed for raising a PR
 
 ### Title
    - (ticketId) :  Title of PR
